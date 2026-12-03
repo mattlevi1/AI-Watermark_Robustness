@@ -1,0 +1,10 @@
+torch
+transformers>=4.56
+datasets
+nltk
+sentencepiece
+sacremoses
+numpy
+scikit-learn
+matplotlib
+pytest
